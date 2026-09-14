@@ -836,7 +836,7 @@ function cEVEBITDA(){
 }
 
 // ── Debt Comparison ─────────────────────────────────────────────
-let dc2Debts=[{name:'Credit Card',bal:8000,rate:22,min:200},{name:'Car Loan',bal:15000,rate:7,min:300},{name:'Student Loan',bal:25000,rate:5.5,min:280},{name:'Medical Bill',bal:3000,rate:0,min:100}];
+let dc2Debts=[{name:'Debt 1',bal:0,rate:0,min:0}];
 const DC2_EXAMPLE=[{name:'Credit Card',bal:8000,rate:22,min:200},{name:'Car Loan',bal:15000,rate:7,min:300},{name:'Student Loan',bal:25000,rate:5.5,min:280},{name:'Medical Bill',bal:3000,rate:0,min:100}];
 function renderDC2(){
   const el=gel('dc2-rows');el.innerHTML='';
@@ -969,8 +969,8 @@ function cPricing(){
 }
 
 // ── Equity ──────────────────────────────────────────────────────
-let founders=[{name:'Founder A',pct:45},{name:'Founder B',pct:45}];
-let rounds=[{name:'Seed',raise:2e6,pre:1e7},{name:'Series A',raise:1e7,pre:4e7}];
+let founders=[{name:'Founder A',pct:0},{name:'Founder B',pct:0}];
+let rounds=[];
 const EQ_EXAMPLE_FOUNDERS=[{name:'Founder A',pct:45},{name:'Founder B',pct:45}];
 const EQ_EXAMPLE_ROUNDS=[{name:'Seed',raise:2e6,pre:1e7},{name:'Series A',raise:1e7,pre:4e7}];
 const EQC=['#F0B90B','#0F4F35','#1B3A5C','#8B6B9E','#8C2E22','#5C7A5E'];
@@ -2882,7 +2882,7 @@ function calcBillSplit(){
   }
   renderInsights('bs-insights',insights);
 }
-let debts=[{name:'Credit Card',bal:8000,rate:22,min:200},{name:'Car Loan',bal:15000,rate:7,min:300},{name:'Student Loan',bal:25000,rate:5.5,min:280}];
+let debts=[{name:'Debt 1',bal:0,rate:0,min:0}];
 const DEBT_EXAMPLE=[{name:'Credit Card',bal:8000,rate:22,min:200},{name:'Car Loan',bal:15000,rate:7,min:300},{name:'Student Loan',bal:25000,rate:5.5,min:280}];
 function renderDebtRows(){
   const el=gel('debt-rows');el.innerHTML='';
@@ -2958,8 +2958,8 @@ function cRental(){
 }
 
 // ── Cash Flow ────────────────────────────────────────────────────
-let cfIncome=[{name:'Salary',amt:8000,freq:'monthly'},{name:'Freelance',amt:2000,freq:'monthly'}];
-let cfExpense=[{name:'Rent/Mortgage',amt:2000,freq:'monthly'},{name:'Food & Groceries',amt:800,freq:'monthly'},{name:'Transportation',amt:400,freq:'monthly'},{name:'Utilities',amt:200,freq:'monthly'},{name:'Entertainment',amt:300,freq:'monthly'}];
+let cfIncome=[{name:'Income 1',amt:0,freq:'monthly'}];
+let cfExpense=[{name:'Expense 1',amt:0,freq:'monthly'}];
 const CF_EXAMPLE_INCOME=[{name:'Salary',amt:8000,freq:'monthly'},{name:'Freelance',amt:2000,freq:'monthly'}];
 const CF_EXAMPLE_EXPENSE=[{name:'Rent/Mortgage',amt:2000,freq:'monthly'},{name:'Food & Groceries',amt:800,freq:'monthly'},{name:'Transportation',amt:400,freq:'monthly'},{name:'Utilities',amt:200,freq:'monthly'},{name:'Entertainment',amt:300,freq:'monthly'}];
 const FM={monthly:1,weekly:4.33,biweekly:2.17,annually:1/12};
