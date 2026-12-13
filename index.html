@@ -206,6 +206,40 @@ a:focus-visible,button:focus-visible,.row:focus-visible,.blog-filter-tab:focus-v
   box-shadow:0 2px 6px rgba(138,109,51,.35);
 }
 
+/* ---------- popular calculators card ---------- */
+.popular-card{
+  max-width:1180px;margin:56px auto 0;padding:0 40px;position:relative;z-index:1;
+}
+.popular-head{display:flex;align-items:baseline;gap:12px;margin-bottom:22px;flex-wrap:wrap}
+.popular-eyebrow{
+  font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--brass);display:flex;align-items:center;gap:8px;
+}
+.popular-eyebrow::before{content:'★';font-size:11px}
+.popular-title{font-family:var(--serif);font-weight:500;font-size:22px;color:var(--ink)}
+.popular-sub{font-size:12.5px;color:var(--muted);margin-left:auto}
+.popular-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.popular-row{
+  border:1px solid rgba(23,27,23,.06);border-radius:14px;
+  padding:17px 19px;transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s;
+  display:flex;
+  background:#fff;position:relative;text-decoration:none;
+  box-shadow:0 1px 2px rgba(23,27,23,.04),0 4px 14px rgba(23,27,23,.05);
+}
+.popular-row:hover{box-shadow:0 4px 10px rgba(23,27,23,.06),0 14px 28px rgba(23,27,23,.09);transform:translateY(-3px)}
+.popular-row-top{display:flex;align-items:center;gap:9px;width:100%}
+.popular-row-name{font-size:14.5px;font-weight:600;letter-spacing:-.01em;font-family:var(--serif);color:var(--ink);flex:1;min-width:0}
+.popular-row-arrow{font-size:13px;color:var(--muted);transition:transform .2s,color .2s;flex-shrink:0}
+.popular-row:hover .popular-row-arrow{transform:translateX(4px);color:var(--ledger)}
+@media (max-width:900px){
+  .popular-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .popular-card{padding:0 20px}
+  .popular-grid{grid-template-columns:1fr}
+  .popular-sub{margin-left:0}
+}
+
 /* ---------- trust strip ---------- */
 .trust{
   position:relative;z-index:1;max-width:1180px;margin:80px auto 0;padding:0 40px 0;
@@ -245,6 +279,15 @@ footer{
   .ticker-track{animation:none}
 }
 </style>
+<!-- Google tag (gtag.js) -->
+<link rel="preconnect" href="https://www.googletagmanager.com">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-61RHHG8E6Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-61RHHG8E6Q');
+</script>
 </head>
 <body>
 <div class="grain"></div>
@@ -314,6 +357,40 @@ footer{
     <span class="tick"><span class="lbl">SIP·STEP-UP 10%</span><span class="val up">$981K</span></span>
   </div>
 </div>
+
+<section class="popular-card" aria-label="Popular calculators">
+  <div class="popular-head">
+    <span class="popular-eyebrow">Featured</span>
+    <h2 class="popular-title">Featured Calculators</h2>
+    <span class="popular-sub">Our picks — good starting points</span>
+  </div>
+  <div class="popular-grid">
+    <a class="popular-row" href="/mortgage">
+      <div class="popular-row-top"><span class="popular-row-name">Mortgage</span><span class="popular-row-arrow">→</span></div>
+    </a>
+    <a class="popular-row" href="/401k">
+      <div class="popular-row-top"><span class="popular-row-name">401(k) Calculator</span><span class="popular-row-arrow">→</span></div>
+    </a>
+    <a class="popular-row" href="/cagr">
+      <div class="popular-row-top"><span class="popular-row-name">CAGR Calculator</span><span class="popular-row-arrow">→</span></div>
+    </a>
+    <a class="popular-row" href="/loan">
+      <div class="popular-row-top"><span class="popular-row-name">Loan / EMI</span><span class="popular-row-arrow">→</span></div>
+    </a>
+    <a class="popular-row" href="/debt">
+      <div class="popular-row-top"><span class="popular-row-name">Debt Payoff Planner</span><span class="popular-row-arrow">→</span></div>
+    </a>
+    <a class="popular-row" href="/retirement">
+      <div class="popular-row-top"><span class="popular-row-name">Retirement Planner</span><span class="popular-row-arrow">→</span></div>
+    </a>
+    <a class="popular-row" href="/tax">
+      <div class="popular-row-top"><span class="popular-row-name">Tax Estimator</span><span class="popular-row-arrow">→</span></div>
+    </a>
+    <a class="popular-row" href="/budget">
+      <div class="popular-row-top"><span class="popular-row-name">50/30/20 Budget</span><span class="popular-row-arrow">→</span></div>
+    </a>
+  </div>
+</section>
 
 <main class="directory" id="directory">
   <div class="dir-head">
